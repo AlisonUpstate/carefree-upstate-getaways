@@ -16,3 +16,12 @@ if(detail){
  if(!h){detail.innerHTML='<h1>Choose a home to explore.</h1><p><a class="button" href="find-a-stay.html">Browse sample homes</a></p>';}
  else {document.title=h.name+' — Sample preview | Upstate Getaways'; detail.innerHTML=`<p class="eyebrow">${h.area} · Illustrative listing</p><h1>${h.name}</h1><p class="detail-intro">${h.tagline}</p><img class="detail-photo" src="../assets/${h.image}" alt="Illustrative interior, not a verified property photo"><div class="detail-columns"><section><p class="home-meta">Up to ${h.guests} guests · ${h.beds} bedrooms${h.pets?' · Pet friendly':''}</p><h2>Picture your stay.</h2><p>${h.description}</p><h3>A home base for your plans</h3><p>Our finished property pages will include verified photos, sleeping arrangements, amenities, location highlights and house guidelines.</p><p>This sample shows the browsing experience. Property features, distances, rates and availability still need confirmation.</p><a href="find-a-stay.html">Keep exploring our homes</a></section><aside class="booking-callout"><p class="eyebrow">TAKE THE NEXT STEP</p><h2>Check your dates.</h2><p>View the real Upstate Getaways collection on Hostfully for live availability and secure booking.</p><a class="button gold" href="https://book.hostfully.com/upstate-getaways-vacation-rentals/search" target="_blank" rel="noopener noreferrer">View live collection</a><p class="small">Opens Hostfully in a new tab. This sample is not linked to an actual property.</p></aside></div>`;}
 }
+
+const featured=document.getElementById('featured-home');
+if(featured){
+ let last=''; try{last=sessionStorage.getItem('carefree-last-featured')||'';}catch(e){}
+ const pool=homes.filter(h=>h.id!==last);
+ const h=pool[Math.floor(Math.random()*pool.length)];
+ try{sessionStorage.setItem('carefree-last-featured',h.id);}catch(e){}
+ featured.innerHTML=`<a class="featured-photo" href="home.html?home=${h.id}" aria-label="Explore featured sample ${h.name}"><img src="../assets/${h.image}" alt="Illustrative interior, not a verified property photo"><span>Sample home</span></a><div class="featured-copy"><p class="eyebrow">FEATURED STAY · ${h.area}</p><h2>${h.name}</h2><p class="featured-tagline">${h.tagline}</p><p>Up to ${h.guests} guests · ${h.beds} bedrooms${h.pets?' · Pet friendly':''}</p><a class="button gold" href="home.html?home=${h.id}">Take a look inside</a><p class="small">A new sample spotlight each time you refresh. This selection is not based on availability or popularity.</p></div>`;
+}
