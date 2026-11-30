@@ -21,3 +21,7 @@ Automated checks validate local assets, navigation, external link targets and Ja
 
 ## Editing
 Each page has its own HTML file. style.css is shared styling, app.js contains accessibility/external-link behavior, and hostfully-booking.js initializes the supplied widget. Keep the folder structure intact.
+
+
+## v4: internal property browsing preview
+Find a stay opens getaways/find-a-stay.html. Six clearly labeled fictional sample homes demonstrate working area, capacity, bedroom and pet filters; each opens an internal detail page. All images and property facts are illustrative. No live rates or availability are claimed. Update the homes array in getaways/browse.js with verified data before launch. The Hostfully link currently opens the full collection, not a property-specific booking. The older plan-your-stay page and widget are retained but are not the main browsing route. Upload all files and folders from this ZIP to the repository root, replacing existing files.
