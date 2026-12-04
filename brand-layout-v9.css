@@ -1,0 +1,12 @@
+/* Header and footer identity sizing, revision 9. */
+header .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:132px;padding:16px 0;min-width:0}
+header .brand-image,footer .brand-image{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:0 1 270px;width:270px;max-width:100%;min-width:0;text-align:center;text-decoration:none;line-height:1.3;letter-spacing:normal;white-space:normal}
+header .brand-image img,footer .brand-image img{display:block;flex:none;width:132px!important;max-width:100%;height:auto!important;max-height:54px;object-fit:contain;margin:0 auto 6px!important}
+header .brand-image .brand-name,footer .brand-image .brand-name{display:block;width:100%;font:800 21px/1.2 'Avenir Next',Avenir,'Trebuchet MS',sans-serif;letter-spacing:-.5px;white-space:normal;overflow-wrap:normal}
+header .brand-image .brand-tagline,footer .brand-image .brand-tagline{display:block;width:100%;font:500 12px/1.5 'Avenir Next',Avenir,'Trebuchet MS',sans-serif;letter-spacing:0;white-space:normal;margin-top:5px}
+header .navlinks{display:flex;flex:1 1 440px;min-width:0;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:12px 22px;width:auto}
+header .navlinks a{flex:0 0 auto;white-space:nowrap;font-size:15px;line-height:1.4}
+footer .footgrid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:28px}
+footer .footgrid>div{min-width:0}footer .brand-image{width:250px;margin:0 0 18px}footer .brand-image .brand-name{font-size:20px}footer .fine{gap:16px;flex-wrap:wrap}footer .fine span{max-width:100%;overflow-wrap:anywhere}
+@media(max-width:980px){header .nav{flex-direction:column;gap:16px}header .brand-image{flex:none}header .navlinks{flex:none;width:100%;justify-content:center}footer .footgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){header .nav{padding:14px 0;gap:14px;min-height:0}header .brand-image,footer .brand-image{width:250px}header .brand-image img,footer .brand-image img{width:116px!important;max-height:46px}header .brand-image .brand-name{font-size:20px}header .navlinks{gap:10px 16px}header .navlinks a{font-size:14px}header .navlinks .button{width:auto;margin:0;min-height:42px;padding:10px 16px}footer .footgrid{grid-template-columns:minmax(0,1fr)}footer .fine{display:flex;flex-direction:column;align-items:flex-start}}

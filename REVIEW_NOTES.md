@@ -11,3 +11,6 @@ Trust copy: public pages invite questions about team standards and coverage. Bac
 Six home listings remain fictional, clearly labeled samples. Filters and rotating spotlight work locally; there is no live API integration or popularity/availability ranking. API pricing and capabilities still need confirmation with Hostfully. Older plan-your-stay widget pages are retained; widget scope and functionality require live validation.
 
 Upload all ZIP contents into the GitHub repository root and replace existing files. Existing URLs remain intact. External links open in a new tab. No GitHub deployment was made by this update.
+
+
+Revision 9: Explicit header/footer identity bounds; stacked name/tagline; navigation wraps at tablet sizes; footer columns cannot overflow. New brand-layout-v9.css and versioned main stylesheet avoid stale styling. Upload ALL files together, including both CSS files.
